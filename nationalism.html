@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>الوطنية مش كلام | حاتم محفوظ قبيصى</title><meta name="description" content="الوطنية مش كلام - بقلم حاتم محفوظ قبيصى"><meta property="og:title" content="الوطنية مش كلام"><meta property="og:image" content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Tahoma,Arial,sans-serif;background:#fdf8ef;color:#222;line-height:1.9}
+header{background:linear-gradient(135deg,#0f766e,#c9a227);color:#fff;padding:28px 16px;text-align:center}
+header h1{font-size:26px} header p{margin-top:8px}
+.nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:12px;background:#fff;position:sticky;top:0;box-shadow:0 2px 10px rgba(0,0,0,.08);z-index:10}
+.nav a{background:#0f766e;color:#fff;padding:8px 14px;border-radius:20px;text-decoration:none;font-size:14px}
+.container{max-width:900px;margin:16px auto;padding:16px;background:#fff;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,.08)}
+.card{border:1px solid #eee;border-radius:14px;overflow:hidden;margin-bottom:16px}
+.card img{width:100%;height:200px;object-fit:cover}
+.card-body{padding:14px}.card-body h2{color:#0f766e;font-size:20px;margin-bottom:6px}
+.btn{display:inline-block;background:#c9a227;color:#fff;padding:10px 18px;border-radius:25px;text-decoration:none;font-weight:bold;margin-top:8px;border:none;cursor:pointer}
+h2{color:#0f766e;margin:22px 0 10px}p,li{font-size:17px;margin-bottom:10px}ul{margin-right:18px}
+.share{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0;padding:14px;background:#f8f9fa;border-radius:12px}
+.share button{flex:1;min-width:110px;padding:11px;border:none;border-radius:25px;cursor:pointer;font-weight:bold;font-size:14px;color:#fff}
+.wa{background:#25D366}.fb{background:#1877F2}.tg{background:#0088cc}.cp{background:#333}.native{background:#0f766e}
+.comments{margin-top:24px;border-top:2px solid #eee;padding-top:16px}
+.comments input,.comments textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin-bottom:10px;font-family:inherit;font-size:16px}
+.comment{background:#f8f9fa;padding:12px;border-radius:10px;margin-bottom:10px}.comment b{color:#0f766e}.comment small{color:#888;display:block}
+footer{text-align:center;padding:20px;color:#777}
+</style></head><body>
+<header><h1>الوطنية مش كلام</h1><p>بقلم: حاتم محفوظ قبيصى</p><p><a href="../index.html" style="color:#fff">← الرجوع للرئيسية</a></p></header>
+<div class="container"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80" style="width:100%;border-radius:14px;max-height:350px;object-fit:cover"><p><b>بقلم: حاتم محفوظ قبيصى</b></p><p>الوطنية مش كلام بنقوله في المناسبات، ولا أغنية بنسمعها. الوطنية فعل. إنك تحافظ على شغلك، وتحترم بلدك، وتساعد جارك، وتحافظ على نظافة شارعك، دي هي الوطنية الحقيقية.</p><p>بلدنا محتاجة من كل واحد فينا إنه يشتغل بضمير، ويحب الخير لغيره، ويكون قدوة لأولاده. لما كل واحد يعمل اللي عليه، البلد كلها هتتقدم.</p>
+<div class="share"><button class="wa" onclick="shareWA()">📲 واتساب</button><button class="fb" onclick="shareFB()">فيسبوك</button><button class="tg" onclick="shareTG()">تليجرام</button><button class="cp" onclick="copyLink()">🔗 نسخ الرابط</button><button class="native" onclick="shareNative()">↗️ مشاركة</button></div>
+<div class="comments"><h2>💬 التعليقات (<span id="count">0</span>)</h2><div id="list"></div><input id="cname" placeholder="اسمك..."><textarea id="ctext" rows="3" placeholder="اكتب تعليقك هنا..."></textarea><button class="btn" style="width:100%" onclick="addComment()">انشر تعليقك</button></div>
+<script>var KEY='comments_'+location.pathname;function load(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}}function render(){var a=load();document.getElementById('count').innerText=a.length;document.getElementById('list').innerHTML=a.map(c=>'<div class="comment"><b>'+c.n+'</b><small>'+c.d+'</small><div>'+c.t+'</div></div>').join('')||'<p style="color:#888">لسه مفيش تعليقات.. كن أول واحد يعلق 👇</p>'}function addComment(){var n=document.getElementById('cname').value.trim();var t=document.getElementById('ctext').value.trim();if(!n||!t){alert('اكتب اسمك والتعليق الأول');return}var a=load();a.unshift({n:n,t:t,d:new Date().toLocaleString('ar-EG')});localStorage.setItem(KEY,JSON.stringify(a));document.getElementById('ctext').value='';render();alert('تم نشر تعليقك ✅')}render();</script>
+</div>
+<footer>© 2026 حاتم محفوظ قبيصى - جميع الحقوق محفوظة</footer><script>
+function getUrl(){return window.location.href} function getTitle(){return document.title}
+function shareWA(){window.open('https://wa.me/?text='+encodeURIComponent(getTitle()+' \n'+getUrl()),'_blank')}
+function shareFB(){window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(getUrl()),'_blank')}
+function shareTG(){window.open('https://t.me/share/url?url='+encodeURIComponent(getUrl())+'&text='+encodeURIComponent(getTitle()),'_blank')}
+function copyLink(){navigator.clipboard.writeText(getUrl()).then(()=>alert('تم نسخ رابط المقال ✅'))}
+function shareNative(){if(navigator.share){navigator.share({title:getTitle(),text:getTitle(),url:getUrl()})}else{copyLink()}}
+function shareSection(id){var el=document.getElementById(id);var url=window.location.origin+'/'+id+'/';var title=el.querySelector('h2').innerText;window.open('https://wa.me/?text='+encodeURIComponent(title+' \n'+url),'_blank')}
+</script></body></html>
